@@ -1,0 +1,7 @@
+ticker,company_name,sector,current_price,wacc,cost_of_equity,price_gordon,price_multiple,blended_price,bear_price,bull_price,upside_pct,yoy_growth,op_margin,fcf_margin,roe,roic,de_ratio,current_ratio,int_cov,score
+TCS_EX,Apex Cloud Solutions (Sample),IT Services,3420,0.1145,0.1148,2090.44,3722.41,2906.43,2105.53,3877.94,-15.02,0.07,0.247,0.1721,0.4216,0.6544,0.06,7.4,135.24,89.1
+FMCG_A,Deccan Consumer Foods (Sample),Consumer Staples,2380,0.1053,0.1054,891.01,1885.57,1388.29,994.83,1870.19,-41.67,0.085,0.214,0.1524,0.387,0.6171,0.06,3.27,118.21,86.1
+INFOSYS_EX,Meridian IT Systems (Sample),IT Services,1480,0.1182,0.1186,1016.44,1793.03,1404.74,1009.69,1880.39,-5.09,0.08,0.218,0.1514,0.3777,0.5792,0.06,7.23,105.39,85.7
+FMCG_B,Vindhya HomeCare Ltd (Sample),Consumer Staples,560,0.1104,0.1109,178.45,362.22,270.33,190.53,368.55,-51.73,0.075,0.175,0.119,0.3036,0.3752,0.18,3.9,28.75,77.7
+IND_A,Coromandel Precision Eng (Sample),Industrials,2650,0.1231,0.1329,1747.91,4567.23,3157.57,2006.78,4529.75,19.15,0.13,0.128,0.0586,0.1627,0.1536,0.56,3.6,5.45,55.3
+IND_B,Kaveri Power & Infra (Sample),Industrials,310,0.1176,0.1406,166.97,367.33,267.15,132.39,432.28,-13.82,0.08,0.152,0.0849,0.1303,0.1052,1.41,4.22,2.31,41.9

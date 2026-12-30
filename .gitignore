@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+financials.db
+.DS_Store
